@@ -1,0 +1,41 @@
+import 
+
+*{
+  margin:0;
+  font-family:Quicksand;
+  color:aliceblue}
+
+  .navbar{
+    padding:20px;
+    display:flex;
+    align-items:center;
+    max-width:600px;
+    margin:0 auto;
+    border:1px solid #fafeda;
+
+    .navbar h1{
+color:#bf1b72;    }
+  }
+
+  .navlinks{
+    margin:auto;
+  }
+
+  .navbar a{
+    margin-left:auto;
+    padding:10px;
+    text-decoration: none;
+  }
+
+  .content{
+    max-width: 600px;
+    margin: 40px;
+    padding:40px ;
+  
+  }
+
+  .navbar a:hover{
+    color:red;
+  }
+
+
